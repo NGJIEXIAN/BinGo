@@ -18,7 +18,7 @@ import java.util.Map;
 @RestController
 @RequestMapping("/api/auth")
 public class AuthController {
-    @PostMapping("/google")
+    @PostMapping("/login")
     public ResponseEntity<?> authenticateWithGoogle(@RequestBody AuthRequest request) {
         try {
             //Verify firebase id token from frontend
